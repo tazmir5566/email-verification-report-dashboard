@@ -1,0 +1,8 @@
+address,result,sub_status
+lee.park@harborworks.example,bad,no_mailbox (synthetic)
+sam.ortiz@brightcart.example,accept_all,catch_all_domain (synthetic)
+amira.khan@northwind-demo.example,ok,
+omar.said@brightcart.example,bad,disabled_mailbox (synthetic)
+ravi.das@oakline-demo.example,ok,
+nora.vik@quietmeadow.example,unverifiable,timeout (synthetic)
+mia.chen@harborworks.example,ok,

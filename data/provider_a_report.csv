@@ -1,0 +1,10 @@
+email,status,reason
+amira.khan@northwind-demo.example,deliverable,
+lee.park@harborworks.example,undeliverable,mailbox does not exist (synthetic)
+sam.ortiz@brightcart.example,risky,domain accepts all addresses (synthetic)
+jo.nguyen@oakline-demo.example,unknown,no response (synthetic)
+Priya.Rao@Northwind-Demo.example,deliverable,
+mia.chen@harborworks.example,deliverable,
+omar.said@brightcart.example,deliverable,
+not-an-email,deliverable,
+tess.holm@quietmeadow.example,pending,unrecognised label in this report
